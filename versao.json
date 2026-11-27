@@ -1,22 +1,26 @@
 {
-  "versao": "0.9.23",
-  "tag": "v0.9.23",
-  "data": "18/11/2026",
-  "publicadaEm": "2026-11-18T22:51:04.137Z",
+  "versao": "0.9.24",
+  "tag": "v0.9.24",
+  "data": "27/11/2026",
+  "publicadaEm": "2026-11-27T15:38:02.285Z",
   "notas": [
-    "Licença: como os instaladores ficam públicos no GitHub, um aparelho novo (ou com o sistema vazio) agora pede o código de licença da loja antes de criar o Master. Sem o código, ninguém consegue usar o sistema. Os aparelhos que já usavam o sistema não pedem nada. O código é o mesmo para todos os aparelhos da loja e aparece em Configurações › Sobre o sistema › Licença.",
-    "Primeira versão que chega pela atualização sozinha: se este aparelho estava na 0.9.22, o sino mostrou “Versão 0.9.23 disponível” e o “Atualizar agora” fez o resto."
+    "Leitor de código de barras: o Enter que o leitor manda no fim do código não envia mais o formulário vazio (ex.: Compra na loja em Pagamentos). Ele só passa para o próximo campo. Vale para todos os campos de código de barras.",
+    "Devolução sem cobrança: na OS que está como “Devolver ao cliente”, escolher “Entregue” agora leva para “Devolvido sem conserto”, que registra na OS que nada foi cobrado e não precisa passar pelo fechamento do dia. No Fechamento do Alexandre, digitar o número de uma OS de devolução mostra o botão “Registrar devolução sem cobrança” (não entra nada no fechamento).",
+    "Saldo devedor vira vale: quando o fechamento do dia do Alexandre ou do Gabriel fica negativo (vales e compras maiores que os serviços), o sistema lança sozinho o vale “Saldo Devedor do Fechamento de DD/MM/AAAA” com esse valor, descontado no próximo fechamento, e o dia fica zerado. Fechamentos negativos que já estão em Pagamentos têm o botão “Lançar o vale do saldo devedor”.",
+    "Meus vales e pagamentos (menu da foto): cada funcionário vê só o que é dele: vales e compras na loja (quanto gastou, quanto já foi descontado e quanto falta), o que tem a receber e o que já recebeu, com a tabela de cada fechamento do dia.",
+    "Reserva › Relatórios: escolha o período e tire o relatório (saldo no começo e no fim, entradas, retiradas, totais por tipo, lançamentos e metas) em A4 ou cupom 80 mm, para imprimir ou salvar em PDF, ou a planilha para abrir no Excel.",
+    "Sugestões no navegador: aberto pelo navegador, o sistema não tem a chave do GitHub, então as sugestões ficavam só no computador. Agora a Ajuda avisa isso, e o Master pode colar a chave ali (“Colar a chave”). Ela fica guardada só naquele computador, fora do código e do backup. As sugestões guardadas vão sozinhas em seguida."
   ],
   "pc": {
-    "arquivo": "KML-Sistema-0.9.23-instalador-PC.exe",
-    "url": "https://github.com/sistema-kml/atualiza/releases/download/v0.9.23/KML-Sistema-0.9.23-instalador-PC.exe",
-    "tamanho": 3791539,
-    "sha256": "d21c6d6e4383cf48efa7ae1e28369f4474bde2227b1fc5ad58785b303bbae40d"
+    "arquivo": "KML-Sistema-0.9.24-instalador-PC.exe",
+    "url": "https://github.com/sistema-kml/atualiza/releases/download/v0.9.24/KML-Sistema-0.9.24-instalador-PC.exe",
+    "tamanho": 3800328,
+    "sha256": "b48d8ac2009917fcb29be59a5d2d62354634a6e3482a96812ccab39d51b352c0"
   },
   "android": {
-    "arquivo": "KML-Sistema-0.9.23-android.apk",
-    "url": "https://github.com/sistema-kml/atualiza/releases/download/v0.9.23/KML-Sistema-0.9.23-android.apk",
-    "tamanho": 4421483,
-    "sha256": "d811e1b7f8e294c08171b19bb46d429c072c943e1b412ddf7ffe5e32aa4a2fee"
+    "arquivo": "KML-Sistema-0.9.24-android.apk",
+    "url": "https://github.com/sistema-kml/atualiza/releases/download/v0.9.24/KML-Sistema-0.9.24-android.apk",
+    "tamanho": 4431925,
+    "sha256": "4bdc6fd115a3aa869c2da9a4bfcda8329ea46af8ef536815d4a5e87f9f911e5b"
   }
 }
