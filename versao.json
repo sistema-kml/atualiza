@@ -1,25 +1,23 @@
 {
-  "versao": "0.9.25",
-  "tag": "v0.9.25",
-  "data": "07/12/2026",
-  "publicadaEm": "2026-12-09T17:30:58.083Z",
+  "versao": "0.9.26",
+  "tag": "v0.9.26",
+  "data": "09/12/2026",
+  "publicadaEm": "2026-12-09T18:19:14.692Z",
   "notas": [
-    "Financeiro e Reserva sem gravar por cima: quando uma tela ficava com uma janela aberta e outra tela gravava (a Reserva, o Caixa, Pagamentos ou Cartões), salvar a janela gravava a cópia antiga por cima e o que a outra tela tinha lançado sumia. Agora o sistema junta as duas mudanças antes de gravar.",
-    "Comemoração da meta: aparece uma vez só para cada meta. Não volta mais ao pagar ou editar uma conta nem a cada lançamento novo na Reserva. Se você mudar o valor da meta, a nova meta comemora quando for batida.",
-    "Dia sem movimento com vales: se o Alexandre ou o Gabriel tem vales, compras ou saldo devedor a descontar, o comprovante do dia sem movimento mostra a lista com o total a descontar (na imagem e na impressão). Uma caixa de marcar na janela tira a lista quando você não quiser mostrar.",
-    "Fechamento do Alexandre com várias peças: cada serviço pode ter quantas peças precisar, do estoque (código P…) ou avulsas (peça que não está cadastrada: digite o nome e o valor). Cada peça avulsa pode ser pela loja ou pelo técnico. Ao puxar uma OS, cada peça dela vem numa linha. Lançamentos antigos continuam como estavam.",
-    "Aparelho só para orçamento: no primeiro acesso de um celular ou computador (depois do código de licença), a opção “Este aparelho é só para fazer orçamento (técnico)” abre o app direto no Orçamento, sem usuário e sem os dados da loja, com o técnico Alexandre Eloi Caetano. Nada fica gravado. As versões novas chegam pelo botão amarelo da barra, e o menu ☰ tem a logo do orçamento e a volta para o sistema completo."
+    "Só orçamento é o padrão: um celular ou computador novo (sem usuários) abre direto no Orçamento, sem usuário e senha e sem pedir nada. Para usar o sistema completo, menu ☰ › “Usar o sistema completo” e cole o código de licença da loja. Os aparelhos que já usam o sistema continuam como estão.",
+    "Só orçamento em qualquer aparelho: em Configurações › Este aparelho (Master), o botão “Usar este aparelho só para orçamento” liga o modo mesmo num aparelho que já tem usuários, sem apagar nada. Para voltar, o menu ☰ pede o código de licença.",
+    "No modo orçamento, o Orçamento não se liga às OS guardadas no aparelho: nada é gravado."
   ],
   "pc": {
-    "arquivo": "KML-Sistema-0.9.25-instalador-PC.exe",
-    "url": "https://github.com/sistema-kml/atualiza/releases/download/v0.9.25/KML-Sistema-0.9.25-instalador-PC.exe",
-    "tamanho": 3808331,
-    "sha256": "c0736b5bdb6c85f425d20e725505576e7cd778de6c169acd10dddf4bcf5ce148"
+    "arquivo": "KML-Sistema-0.9.26-instalador-PC.exe",
+    "url": "https://github.com/sistema-kml/atualiza/releases/download/v0.9.26/KML-Sistema-0.9.26-instalador-PC.exe",
+    "tamanho": 3809731,
+    "sha256": "60d9c8652d5f1bf5259046b30befe0dd403782a0fc4524806f969070c6f86f9d"
   },
   "android": {
-    "arquivo": "KML-Sistema-0.9.25-android.apk",
-    "url": "https://github.com/sistema-kml/atualiza/releases/download/v0.9.25/KML-Sistema-0.9.25-android.apk",
-    "tamanho": 4438885,
-    "sha256": "a40227bf0bd4590303f867be2bfefa79fae5a16e3c7665a1ee540ec95df0b5d1"
+    "arquivo": "KML-Sistema-0.9.26-android.apk",
+    "url": "https://github.com/sistema-kml/atualiza/releases/download/v0.9.26/KML-Sistema-0.9.26-android.apk",
+    "tamanho": 4439817,
+    "sha256": "b7cb46880b6b865570d0e1752b8214f3dee2d30749cdf4db99bb870bd9c7fea8"
   }
 }
